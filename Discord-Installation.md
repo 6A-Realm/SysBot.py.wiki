@@ -4,7 +4,7 @@
 
 ## 3. Turn on PRESENCE INTENT and SERVER MEMBERS INTENT in the bot's settings page on the developer portal.
 
-https://github.com/6A-Realm/SysBot.py-res/blob/main/3.PNG
+![](https://github.com/6A-Realm/SysBot.py-res/blob/main/3.PNG)
 
 ## 4. Fill out the downloaded [config.example.yaml](https://github.com/6A-Realm/SysBot.py/blob/main/config.example.yaml) and rename to config.yaml.
 
