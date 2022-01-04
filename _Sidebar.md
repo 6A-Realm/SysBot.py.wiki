@@ -1,4 +1,4 @@
-1. Home
+1. [Home](https://github.com/6A-Realm/SysBot.py/wiki)
 2. [Discord](https://github.com/6A-Realm/SysBot.py/wiki/Discord)
    * Installation
    * Features
