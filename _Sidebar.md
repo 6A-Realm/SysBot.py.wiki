@@ -4,7 +4,7 @@
    * [Installation](https://github.com/6A-Realm/SysBot.py/wiki/Discord-Installation)
    * [Features](https://github.com/6A-Realm/SysBot.py/wiki/Discord-Features)
    * [Troubleshooting](https://github.com/6A-Realm/SysBot.py/wiki/Discord-Troubleshooting)
-3. Trade Bot
+3. [Trade Bot](https://github.com/6A-Realm/SysBot.py/wiki/Trade-Bot)
    * Installation
    * Features
    * Troubleshooting
