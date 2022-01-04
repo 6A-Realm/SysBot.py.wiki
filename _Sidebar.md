@@ -9,3 +9,4 @@
    * [SysBot Features](https://github.com/6A-Realm/SysBot.py/wiki/Trade-Features)
    * [Remote Features](https://github.com/6A-Realm/SysBot.py/wiki/Remote-Features)
    * Troubleshooting
+       - Connection Errors
