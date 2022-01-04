@@ -1,0 +1,1 @@
+Automated trade bot interacting with sys-botbase. 
