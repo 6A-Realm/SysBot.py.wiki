@@ -8,5 +8,5 @@
    * [Installation](https://github.com/6A-Realm/SysBot.py/wiki/Trade-Installation)
    * [SysBot Features](https://github.com/6A-Realm/SysBot.py/wiki/Trade-Features)
    * [Remote Features](https://github.com/6A-Realm/SysBot.py/wiki/Remote-Features)
-   * Troubleshooting
-       - Connection Errors
+   * [Troubleshooting](https://github.com/6A-Realm/SysBot.py/wiki/Trade-Troubleshooting)
+       - [Connection Errors](https://github.com/6A-Realm/SysBot.py/wiki/Connection-Issues)
